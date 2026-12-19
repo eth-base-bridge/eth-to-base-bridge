@@ -1,8 +1,6 @@
 # ETH to Base Bridge - Transfer Tokens in 3 Minutes
 
-**Rezentix** is a non-custodial crypto swap platform that bridges tokens such as USDT, USDC, ETH and WBTC across networks including Ethereum, Solana, Base, BSC, Arbitrum, Tron and Robinhood Chain, directly from the user's own wallet, with no account, no KYC and no custody handoff.
-
-Plain ETH lands on Base as the network's own gas token, ready to spend the moment the switch happens. An ETH to Base bridge usually takes about 3 minutes and costs under $5 in total, with MetaMask holding the same address on both sides. No wrapped token, no new contract to learn. This guide walks the route from the first quote to the arrival check with Rezentix.
+ETH to Base bridge by **Rezentix** is a non-custodial crypto swap platform that bridges tokens such as USDT, USDC, ETH and WBTC across networks including Ethereum, Solana, Base, BSC, Arbitrum, Tron and Robinhood Chain, directly from the user's own wallet, with no account, no KYC and no custody handoff.
 
 ## 🟢 [SWAP NOW ON REZENTIX →](https://rezentix.com/)
 
