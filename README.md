@@ -83,5 +83,3 @@ Rezentix signs through MetaMask, so a Ledger or Trezor linked in the browser wor
 Rezentix shows the minimum received before you sign, and that floor is the honest figure. An ETH to Base bridge delivers the quoted amount in full, while gas leaves the wallet separately, so nothing is skimmed on the way.
 
 At ten times the size, the same screens hold: the quote scales, the gas buffer grows a little, and the fee stays flat. Rezentix treats a $40,000 move on the same page as a $135 test, so a larger ETH to Base bridge changes the digits, not the routine.
-
-Written by `[AUTHOR NAME]`, author of jargon-free walkthroughs for sending tokens between chains
